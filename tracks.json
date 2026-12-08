@@ -1,183 +1,175 @@
 {
-  "artist": "BxbyTee",
-  "bio": "I am an independent hip-hop artist and producer who creates under the name Bxbytee. My musical identity is deeply rooted in modern trap, and aggressive lyrical style pulling direct influence from artists like EST Gee, Lil Double 0, and Big Scarr.",
-  "hero_photo": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-  "profile_photo": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-  "releases": [
-    {
-      "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/cac687ff-8833-4779-969d-a61f1b994b37/",
-      "date": "21 Nov 2026",
-      "name": "Made It Happen",
-      "type": "Album"
-    },
-    {
-      "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/0059dbb5-dc40-49b2-b563-596effae5bae/",
-      "date": "25 Nov 2026",
-      "name": "Right Now",
-      "type": "Single"
-    },
-    {
-      "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/3738120b-f002-444e-b6f8-1ba5af8dcd51/",
-      "date": "25 Nov 2026",
-      "name": "West Side Freestyle",
-      "type": "Single"
-    }
-  ],
-  "stats": {
-    "followers": "173",
-    "following": "38",
-    "plays": "3,584",
-    "releases": "3",
-    "tracks": "18"
+ "artist": "BxbyTee",
+ "bio": "I am an independent hip-hop artist and producer who creates under the name Bxbytee. My musical identity is deeply rooted in modern trap, and aggressive lyrical style pulling direct influence from artists like EST Gee, Lil Double 0, and Big Scarr.",
+ "hero_photo": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+ "profile_photo": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+ "releases": [
+  {
+   "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/cac687ff-8833-4779-969d-a61f1b994b37/",
+   "date": "21 Nov 2026",
+   "name": "Made It Happen",
+   "type": "Album"
   },
-  "tracks": [
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "2 Dec 2026",
-      "song_id": "757ee4ee-86ee-f111-b1a1-000d3aa44618",
-      "title": "One Day",
-      "revision_id": "5d57a4d0-3c74-49ef-ae8c-601c8db6f435",
-      "revision_post_id": "61a4db2e-7623-48f2-8e18-a2156a2ea6a3"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/1d4348da-f0ba-4410-aee1-4db80e9b1bb5/",
-      "date": "1 Dec 2026",
-      "song_id": "2ec3c481-2dc1-41ef-809c-c12ba347f2ed",
-      "title": "My mind again",
-      "revision_id": "a1329e7e-e3e5-427f-885c-c01d99b1f62b",
-      "revision_post_id": "d9f27fa5-8e35-45ca-b4f7-e1f60d425f88"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "29 Nov 2026",
-      "song_id": "a6c8ed60-8f83-42c2-96fa-2e7b62ae2cbf",
-      "title": "Back In Bizzness",
-      "revision_id": "496a1e54-4f32-4dcc-a34e-e93b128e306d",
-      "revision_post_id": "5da662fb-7c73-422d-8438-314768a5db59"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "18 Nov 2026",
-      "song_id": "e7126572-66e7-469c-992c-92a1096feeef",
-      "title": "Talm Bout In it (Ft. PraiseTymes)",
-      "revision_id": "2c751099-a70f-4657-b6e5-f5662a3cb235",
-      "revision_post_id": "e1f3978a-f468-4759-a422-62398b41b4be"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/192f04fa-3a60-45df-b974-92f043cbee67/",
-      "date": "15 Nov 2026",
-      "song_id": "3e3928a1-3ea6-4e2a-bc64-eed3be34b22e",
-      "tag": "Top track \u00b7 507 plays",
-      "title": "Cant Stop, You Trippin",
-      "revision_id": "05d7aa93-e0a5-4c24-8f4f-0bdd8f64469f",
-      "revision_post_id": "69bceea4-d496-436d-bdd4-cb933b32b068"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/71885855-2887-45d0-91af-19cb86c6fbc2/",
-      "date": "14 Nov 2026",
-      "song_id": "bcf92aa4-abbd-4613-bfe4-57b16abbdf0b",
-      "title": "4:50 Type Shit",
-      "revision_id": "8f7b64ec-ee02-4c4e-a927-487941453448",
-      "revision_post_id": "c06882d2-9fa2-4f38-9eac-1a8a2f7f4ba0"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/46a11e90-55f7-437d-88eb-c6957890b257/",
-      "date": "9 Nov 2026",
-      "song_id": "fe78569f-5f81-4275-bb0e-5b4248495e37",
-      "title": "Rookie Season",
-      "revision_id": "427ece52-8c50-439c-b9a6-55c4e93ad682",
-      "revision_post_id": "65dbb3b6-4afa-4b40-b779-912d8d74fbbe"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/2c22ba6c-170a-41f8-a8bf-c716a7fc00dd/",
-      "date": "22 Oct 2026",
-      "duration": "1:56",
-      "song_id": "134dac58-f0ec-4816-a64a-c6652b933e02",
-      "title": "Hard 2 Love",
-      "revision_id": "8602d93c-a3ae-46be-b951-41465c4aec6f",
-      "revision_post_id": "edddf1d5-30d7-470d-8eff-7eea29bc7ca4"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "3 Oct 2026",
-      "song_id": "54c2e885-f660-42cd-aaca-07cf0682b35b",
-      "title": "How Tf We Still Friends (Ft. BxbyTee) Remix",
-      "revision_id": "7e2a1c20-0c66-4c7b-9d6f-b1c9bdb8d176",
-      "revision_post_id": "00c690b4-c3d4-4013-ae7b-eee7e2f572be"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "29 Sep 2026",
-      "song_id": "dad101f3-b0b0-4e3c-b13a-bb5e953cd63a",
-      "title": "Talkin Bizzness",
-      "revision_id": "3cf8aa02-e46c-4eb6-b787-8c5552f1e8e9",
-      "revision_post_id": "e5f1c520-c262-44fe-8bdb-74b65db15b75"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/b7d93716-84c2-44d9-9c00-45390a3f79c5/",
-      "date": "25 Sep 2026",
-      "song_id": "89754480-4f91-4df5-80a1-f36b044421ec",
-      "note": "Also out as a distributed single \u201cDoin The Most (feat. Shamzz)\u201d \u00b7 28 Sep 2026",
-      "title": "Doin The Most",
-      "revision_id": "d19cebfa-3351-4e5e-8ce2-4f0ff15795f6",
-      "revision_post_id": "77fd6ebf-28ce-46b6-83b5-f1f3fa4319fd"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/19f6d1c7-88c7-4a67-b59d-771de4bcfd4e/",
-      "date": "24 Sep 2026",
-      "song_id": "2494edff-bc9e-4ba2-ad76-7291651dd725",
-      "title": "West Side Freestyle (Ft. KTOCRZY)",
-      "revision_id": "16c67135-f513-42fb-81d6-db4ab622c236",
-      "revision_post_id": "584ed439-03b3-41fe-a354-7b6194f17746"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/104235b8-7ff6-4a0c-a2d1-ad2b6dc8acb2/",
-      "date": "23 Sep 2026",
-      "song_id": "58fd7eed-26d3-453c-b57e-d4a6f3a32448",
-      "title": "Sunday (ft. iann & D2low734)",
-      "revision_id": "061d06c3-aa19-4a5c-9af1-7a155826122b",
-      "revision_post_id": "0b1715b5-2c28-4428-87ee-a9f0312d0817"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "9 Sep 2026",
-      "song_id": "642bae31-31a0-438b-9901-bbdaa8fe4a7e",
-      "title": "Got it Right (Remix)",
-      "revision_id": "83eab76b-9dbb-4909-9179-e082f47fa944",
-      "revision_post_id": "c04981cc-c0b5-433c-8549-5e953559f91c"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/4cdf50f1-ed3c-4f98-9af3-c4eb9bc8bd07/",
-      "date": "11 Jul 2026",
-      "song_id": "b55edf47-bf93-45b7-b793-919907df6e0c",
-      "title": "Triple 3 - BxbyTee (Ft. KTOCRZY, Tj2Smoove)",
-      "revision_id": "27e211e2-d010-4834-8587-029050ee1bf0",
-      "revision_post_id": "c396e3f0-e9c0-42b2-bb5f-9b311e1205e6"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "14 May 2026",
-      "song_id": "1b8993f9-fd64-41d1-bcdb-a9f124278570",
-      "title": "Right Now - BxbyTee (ft. D2low734)",
-      "revision_id": "837200a2-7ccc-4516-88bf-b9e731de3672",
-      "revision_post_id": "6f31e0e0-c9fc-4b1b-93dc-468bd06d34cc"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
-      "date": "23 Apr 2026",
-      "song_id": "8be81747-6ee0-4d13-8232-9da972ae4f52",
-      "title": "Mane Odii x BxbyTee - TERMINATOR (FREESTYLE)",
-      "revision_id": "44b9b322-852f-4540-af6b-65d147b87daf",
-      "revision_post_id": "c03b94a2-6842-4ba5-991f-2356f76c4595"
-    },
-    {
-      "cover": "https://images.cdn.bandlab.com/v1.0/songs/71df75a7-4be2-441a-a91d-08f1936ab07d/",
-      "date": "17 Apr 2026",
-      "duration": "1:46",
-      "song_id": "5d0d53f2-0a4d-46b2-8902-bbb15fb49232",
-      "title": "In My Bagg",
-      "revision_id": "9e784b38-e247-4222-8c7d-6bdc5505dcdf",
-      "revision_post_id": "9701f45c-dbd2-437c-a1e9-2c4a33814e50"
-    }
-  ]
+  {
+   "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/0059dbb5-dc40-49b2-b563-596effae5bae/",
+   "date": "25 Nov 2026",
+   "name": "Right Now",
+   "type": "Single"
+  },
+  {
+   "cover": "https://bl-prod-images.azureedge.net/v1.3/albums/3738120b-f002-444e-b6f8-1ba5af8dcd51/",
+   "date": "25 Nov 2026",
+   "name": "West Side Freestyle",
+   "type": "Single"
+  }
+ ],
+ "stats": {
+  "followers": "173",
+  "following": "38",
+  "plays": "3,584",
+  "releases": "3",
+  "tracks": "18"
+ },
+ "tracks": [
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "2 Dec 2026",
+   "song_id": "757ee4ee-86ee-f111-b1a1-000d3aa44618",
+   "title": "One Day",
+   "revision_id": "5d57a4d0-3c74-49ef-ae8c-601c8db6f435",
+   "revision_post_id": "61a4db2e-7623-48f2-8e18-a2156a2ea6a3"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/1d4348da-f0ba-4410-aee1-4db80e9b1bb5/",
+   "date": "1 Dec 2026",
+   "song_id": "2ec3c481-2dc1-41ef-809c-c12ba347f2ed",
+   "title": "My mind again",
+   "revision_id": "a1329e7e-e3e5-427f-885c-c01d99b1f62b",
+   "revision_post_id": "d9f27fa5-8e35-45ca-b4f7-e1f60d425f88"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "29 Nov 2026",
+   "song_id": "a6c8ed60-8f83-42c2-96fa-2e7b62ae2cbf",
+   "title": "Back In Bizzness",
+   "revision_id": "496a1e54-4f32-4dcc-a34e-e93b128e306d",
+   "revision_post_id": "5da662fb-7c73-422d-8438-314768a5db59"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "18 Nov 2026",
+   "song_id": "e7126572-66e7-469c-992c-92a1096feeef",
+   "title": "Talm Bout In it (Ft. PraiseTymes)",
+   "revision_id": "2c751099-a70f-4657-b6e5-f5662a3cb235",
+   "revision_post_id": "e1f3978a-f468-4759-a422-62398b41b4be"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/192f04fa-3a60-45df-b974-92f043cbee67/",
+   "date": "15 Nov 2026",
+   "song_id": "3e3928a1-3ea6-4e2a-bc64-eed3be34b22e",
+   "tag": "Top track \u00b7 507 plays",
+   "title": "Cant Stop, You Trippin",
+   "revision_id": "05d7aa93-e0a5-4c24-8f4f-0bdd8f64469f",
+   "revision_post_id": "69bceea4-d496-436d-bdd4-cb933b32b068"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/71885855-2887-45d0-91af-19cb86c6fbc2/",
+   "date": "14 Nov 2026",
+   "song_id": "bcf92aa4-abbd-4613-bfe4-57b16abbdf0b",
+   "title": "4:50 Type Shit",
+   "revision_id": "8f7b64ec-ee02-4c4e-a927-487941453448",
+   "revision_post_id": "c06882d2-9fa2-4f38-9eac-1a8a2f7f4ba0"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/46a11e90-55f7-437d-88eb-c6957890b257/",
+   "date": "9 Nov 2026",
+   "song_id": "fe78569f-5f81-4275-bb0e-5b4248495e37",
+   "title": "Rookie Season",
+   "revision_id": "427ece52-8c50-439c-b9a6-55c4e93ad682",
+   "revision_post_id": "65dbb3b6-4afa-4b40-b779-912d8d74fbbe"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/2c22ba6c-170a-41f8-a8bf-c716a7fc00dd/",
+   "date": "22 Oct 2026",
+   "duration": "1:56",
+   "song_id": "134dac58-f0ec-4816-a64a-c6652b933e02",
+   "title": "Hard 2 Love",
+   "revision_id": "8602d93c-a3ae-46be-b951-41465c4aec6f",
+   "revision_post_id": "edddf1d5-30d7-470d-8eff-7eea29bc7ca4"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "3 Oct 2026",
+   "song_id": "54c2e885-f660-42cd-aaca-07cf0682b35b",
+   "title": "How Tf We Still Friends (Ft. BxbyTee) Remix",
+   "revision_id": "7e2a1c20-0c66-4c7b-9d6f-b1c9bdb8d176",
+   "revision_post_id": "00c690b4-c3d4-4013-ae7b-eee7e2f572be"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "29 Sep 2026",
+   "song_id": "dad101f3-b0b0-4e3c-b13a-bb5e953cd63a",
+   "title": "Talkin Bizzness",
+   "revision_id": "3cf8aa02-e46c-4eb6-b787-8c5552f1e8e9",
+   "revision_post_id": "e5f1c520-c262-44fe-8bdb-74b65db15b75"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/b7d93716-84c2-44d9-9c00-45390a3f79c5/",
+   "date": "25 Sep 2026",
+   "song_id": "89754480-4f91-4df5-80a1-f36b044421ec",
+   "note": "Also out as a distributed single \u201cDoin The Most (feat. Shamzz)\u201d \u00b7 28 Sep 2026",
+   "title": "Doin The Most",
+   "revision_id": "d19cebfa-3351-4e5e-8ce2-4f0ff15795f6",
+   "revision_post_id": "77fd6ebf-28ce-46b6-83b5-f1f3fa4319fd"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/19f6d1c7-88c7-4a67-b59d-771de4bcfd4e/",
+   "date": "24 Sep 2026",
+   "song_id": "2494edff-bc9e-4ba2-ad76-7291651dd725",
+   "title": "West Side Freestyle (Ft. KTOCRZY)",
+   "revision_id": "16c67135-f513-42fb-81d6-db4ab622c236",
+   "revision_post_id": "584ed439-03b3-41fe-a354-7b6194f17746"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/104235b8-7ff6-4a0c-a2d1-ad2b6dc8acb2/",
+   "date": "23 Sep 2026",
+   "song_id": "58fd7eed-26d3-453c-b57e-d4a6f3a32448",
+   "title": "Sunday (ft. iann & D2low734)",
+   "revision_id": "061d06c3-aa19-4a5c-9af1-7a155826122b",
+   "revision_post_id": "0b1715b5-2c28-4428-87ee-a9f0312d0817"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "9 Sep 2026",
+   "song_id": "642bae31-31a0-438b-9901-bbdaa8fe4a7e",
+   "title": "Got it Right (Remix)",
+   "revision_id": "83eab76b-9dbb-4909-9179-e082f47fa944",
+   "revision_post_id": "c04981cc-c0b5-433c-8549-5e953559f91c"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/4cdf50f1-ed3c-4f98-9af3-c4eb9bc8bd07/",
+   "date": "11 Jul 2026",
+   "song_id": "b55edf47-bf93-45b7-b793-919907df6e0c",
+   "title": "Triple 3 - BxbyTee (Ft. KTOCRZY, Tj2Smoove)",
+   "revision_id": "27e211e2-d010-4834-8587-029050ee1bf0",
+   "revision_post_id": "c396e3f0-e9c0-42b2-bb5f-9b311e1205e6"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/users/65e7b104-ce8f-4877-b6d3-2dab386d8b2c/",
+   "date": "14 May 2026",
+   "song_id": "1b8993f9-fd64-41d1-bcdb-a9f124278570",
+   "title": "Right Now - BxbyTee (ft. D2low734)",
+   "revision_id": "837200a2-7ccc-4516-88bf-b9e731de3672",
+   "revision_post_id": "6f31e0e0-c9fc-4b1b-93dc-468bd06d34cc"
+  },
+  {
+   "cover": "https://images.cdn.bandlab.com/v1.0/songs/71df75a7-4be2-441a-a91d-08f1936ab07d/",
+   "date": "17 Apr 2026",
+   "duration": "1:46",
+   "song_id": "5d0d53f2-0a4d-46b2-8902-bbb15fb49232",
+   "title": "In My Bagg",
+   "revision_id": "9e784b38-e247-4222-8c7d-6bdc5505dcdf",
+   "revision_post_id": "9701f45c-dbd2-437c-a1e9-2c4a33814e50"
+  }
+ ]
 }
